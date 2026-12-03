@@ -5,7 +5,7 @@ export const cultosFallback: Culto[] = [
     id: 1,
     titulo: "Escola Bíblica",
     dia_semana: "Domingo",
-    horario: "09:00",
+    horario: "08:00",
     descricao: "A Escola Bíblica é um momento de aprendizado e crescimento espiritual, onde exploramos as Escrituras Sagradas e aprofundamos nossa compreensão da fé cristã.",
   },
   {

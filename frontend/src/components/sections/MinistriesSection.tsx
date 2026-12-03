@@ -80,6 +80,28 @@ function MinistriesSection() {
                             maturidade cristã e fundamentação bíblica 
                             para todas as idades.</p>
                     </article>
+
+                    <article className="ministry-card">
+                        <h3>Criative</h3>
+
+                        <p>Deus nos deu dons criativos para edificar a Sua
+                            Igreja e alcançar o mundo. No Criative, unimos
+                            fotografia, vídeo, design, redes sociais com um 
+                            só objetivo: servir com excelência e apontar para
+                            Cristo. 
+                         </p>
+                    </article>
+
+                    <article className="ministry-card">
+                        <h3>Uma Só Carne</h3>
+                        <p>O Uma Só Carne é o ministério de casais da nossa igreja,
+                            nascido do desejo de ver famílias saudáveis, restauradas
+                            e centradas em Cristo. Inspirados em Genêsis 2:24, acreditamos
+                            que um casamento forte reflete o amor de Deus. 
+                            Promovemos encontros dicipulado e momentos de comunhão 
+                            para fortalecer a aliança entre marido e mulher em todas as estações da vida</p>
+                    </article>
+
                 </div>
             </div>
         </section>
