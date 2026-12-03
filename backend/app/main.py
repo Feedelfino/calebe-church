@@ -1,15 +1,14 @@
 from fastapi import FastAPI
-
+from fastapi.middleware.cors import CORSMiddleware
 from app.api.routes import health, cultos
 
-from fastapi.middleware.cors import CORSMiddleware
-
-
-
-app = FastAPI( 
+app = FastAPI(
     title="Calebe Church API",
     description="API institucional da Calebe Church",
-    version="0.1.0"
+    version="0.1.0",
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None,
 )
 
 app.add_middleware(
@@ -17,23 +16,18 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "http://calebechurch.com.br",
+        "https://calebechurch.com.br",
         "https://www.calebechurch.com.br",
     ],
-    
     allow_origin_regex=r"https://.*\.vercel\.app",
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_credentials=False,
+    allow_methods=["GET", "OPTIONS"],
+    allow_headers=["Accept", "Content-Type"],
 )
 
 @app.get("/")
 def read_root():
-    return {
-        "message": "API Calebe Funcionando"
-
-    } 
-
+    return {"message": "API Calebe Funcionando"}
 
 app.include_router(health.router)
 app.include_router(cultos.router)
