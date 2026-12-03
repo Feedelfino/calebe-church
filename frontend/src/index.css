@@ -110,3 +110,39 @@ button {
     padding: 0 var(--space-sm)
   }
 }
+
+/* Efeito Dourado Metálico idêntico ao brasão do logo */
+.navbar-logo,
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #C59B27 0%,
+    #FFF3B0 26%,
+    #E5B842 50%,
+    #FFF7C2 74%,
+    #B07D19 100%
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(229, 184, 66, 0.35));
+}
+
+/* Efeito Dourado Metálico idêntico ao brasão do logo */
+.navbar-logo,
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #C59B27 0%,
+    #FFF3B0 26%,
+    #E5B842 50%,
+    #FFF7C2 74%,
+    #B07D19 100%
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(229, 184, 66, 0.35));
+}
