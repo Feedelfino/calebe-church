@@ -12,7 +12,7 @@ function HeroSection() {
                 />
                 
 
-                <p>Perseverar em seguir ao Senhor</p>
+                <p className="hero-subtitle">Perseverar em seguir ao Senhor</p>
 
                 <a href="#localizacao" className="hero-button">
                     Venha nos Visitar
