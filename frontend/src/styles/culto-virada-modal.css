@@ -1,0 +1,193 @@
+.virada-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 13, 26, 0.82);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+  animation: viradaFadeIn 0.35s ease;
+}
+
+.virada-modal {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  background: linear-gradient(160deg, #0e2647 0%, #071426 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 16px;
+  padding: 36px 28px 32px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), 0 0 30px rgba(212, 175, 55, 0.15);
+  animation: viradaSlideUp 0.35s ease;
+}
+
+.virada-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #f3e08b;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.virada-close:hover {
+  background: rgba(212, 175, 55, 0.2);
+  transform: scale(1.06);
+}
+
+.virada-logo {
+  width: 82px;
+  height: auto;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.virada-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f3e08b;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.virada-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.virada-date {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.virada-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.virada-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 10px;
+  padding: 12px 6px;
+}
+
+.virada-number {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 30%, #E5B842 60%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.virada-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 4px;
+}
+
+.virada-message {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 24px;
+}
+
+.virada-cta {
+  display: inline-block;
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #C59B27 0%, #F3E08B 35%, #D4AF37 65%, #AA771C 100%);
+  color: #0b1f3a;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.virada-cta:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+/* Botão flutuante discreto quando o pop-up é fechado */
+.virada-floating-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9990;
+  background: linear-gradient(135deg, #0e2647 0%, #071426 100%);
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  color: #f3e08b;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.virada-floating-btn:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes viradaFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes viradaSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 420px) {
+  .virada-modal {
+    padding: 30px 18px 24px;
+  }
+  .virada-title {
+    font-size: 1.65rem;
+  }
+  .virada-number {
+    font-size: 1.45rem;
+  }
+}
