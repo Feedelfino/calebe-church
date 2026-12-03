@@ -15,7 +15,12 @@
 
     margin-bottom: var(--space-sm);
 
-    color: var(--color-secondary);
+    background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 
     font-size: var(--font-size-sm);
 
@@ -32,7 +37,12 @@
 }
 
 .location-header h2 strong {
-    color: var(--color-secondary);
+    background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 }
 
 .location-content {
@@ -85,7 +95,12 @@
 .location-subtitle {
      margin-bottom: var(--space-lg);
 
-    color: var(--color-secondary);
+    background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 }
 
 .location-info {
@@ -113,7 +128,12 @@
 
     border-radius: 12px;
 
-    background-color: var(--color-secondary);
+    background-background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 
     color: var(--color-primary);
 

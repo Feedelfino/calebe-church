@@ -15,7 +15,12 @@
 
   margin-bottom: var(--space-sm);
 
-  color: var(--color-secondary);
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 
   font-size: var(--font-size-sm);
 
@@ -30,7 +35,12 @@
 }
 
 .social-media-header h2 strong {
-  color: var(--color-secondary);
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 }
 
 .social-media-header p {
@@ -120,7 +130,12 @@
 
   margin: var(--space-sm) 0;
 
-  color: var(--color-secondary);
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
 
   text-decoration: none;
 
@@ -178,7 +193,12 @@
 }
 
 .social-media-footer p {
-  color: var(--color-secondary);
+  background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
   font-size: var(--font-size-base);
   line-height: 1.7;
   max-width: 100%;
