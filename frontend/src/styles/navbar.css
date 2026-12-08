@@ -96,6 +96,34 @@
         font-size: var(--font-size-base);
     }
 }
+
+/* Estilo Branco Metálico unificado para todos os links e o botão Contato */
+.navbar-menu a,
+.navbar-contact-trigger {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f1f5f9 45%,
+    #cbd5e1 85%,
+    #ffffff 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 1px 4px rgba(255, 255, 255, 0.22));
+  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+}
+
+.navbar-menu a:hover,
+.navbar-contact-trigger:hover {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.55));
+  transform: translateY(-1px);
+}
+
 /* Menu suspenso do botão Contato (WhatsApp / Instagram) */
 .navbar-contact-dropdown {
   position: relative;
@@ -104,21 +132,14 @@
 }
 
 .navbar-contact-trigger {
-  background: transparent;
+  background-color: transparent;
   border: none;
-  color: inherit;
-  font-size: inherit;
-  font-weight: inherit;
+  font-family: inherit;
   cursor: pointer;
   padding: 0;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: opacity 0.2s ease;
-}
-
-.navbar-contact-trigger:hover {
-  opacity: 0.85;
+  gap: 5px;
 }
 
 .navbar-contact-menu {
@@ -141,16 +162,14 @@
   display: block;
   padding: 10px 14px;
   border-radius: 6px;
-  color: #ffffff;
   text-decoration: none;
   font-size: 0.92rem;
-  font-weight: 600;
-  transition: background 0.2s ease, color 0.2s ease;
+  font-weight: 700;
+  transition: background 0.2s ease, filter 0.2s ease;
 }
 
 .navbar-contact-menu a:hover {
   background: rgba(212, 175, 55, 0.16);
-  color: #f3e08b;
 }
 
 @media (max-width: 768px) {
