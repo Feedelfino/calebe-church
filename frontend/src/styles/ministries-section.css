@@ -7,11 +7,25 @@
   text-align: center;
 }
 
+/* Título principal "Ministérios" em Azul-Marinho Metálico */
 .ministries-container h2 {
+  display: inline-block;
   font-size: var(--font-size-3xl);
   font-weight: 800;
   margin-bottom: var(--space-xs);
-  color: var(--color-primary);
+  background: linear-gradient(
+    135deg,
+    #071529 0%,
+    #1b467a 26%,
+    #0b1f3a 50%,
+    #3b6ea5 74%,
+    #061121 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(11, 31, 58, 0.16));
 }
 
 .ministries-subtitle {
@@ -28,17 +42,37 @@
 }
 
 .ministry-card {
+  position: relative;
+  overflow: hidden;
   width: 100%;
-  padding: 18px 22px;
+  padding: 18px 22px 18px 25px;
   border-radius: 14px;
   background-color: #ffffff;
-  border: 1px solid rgba(11, 31, 58, 0.08);
-  border-left: 3px solid #d4af37;
+  border: 1px solid rgba(11, 31, 58, 0.09);
   box-shadow: 0 4px 16px rgba(11, 31, 58, 0.06);
   text-align: left;
   cursor: pointer;
   user-select: none;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* Filete lateral esquerdo em Dourado Metálico */
+.ministry-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: linear-gradient(
+    180deg,
+    #C59B27 0%,
+    #FFF3B0 26%,
+    #E5B842 50%,
+    #FFF7C2 74%,
+    #B07D19 100%
+  );
+  box-shadow: 1px 0 8px rgba(229, 184, 66, 0.3);
 }
 
 .ministry-card:hover {
@@ -59,19 +93,46 @@
   gap: 12px;
 }
 
+/* Nomes dos ministérios em Azul-Marinho Metálico com brilho especular */
 .ministry-card h3 {
   margin: 0;
-  font-size: 1.18rem;
-  font-weight: 700;
-  color: var(--color-primary);
+  font-size: 1.2rem;
+  font-weight: 800;
+  background: linear-gradient(
+    135deg,
+    #071529 0%,
+    #1e4d85 26%,
+    #0b1f3a 50%,
+    #457bb5 74%,
+    #061121 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 2px rgba(11, 31, 58, 0.14));
+  transition: background-position 0.45s ease, filter 0.25s ease;
 }
 
+/* Desliza o reflexo metálico ao passar o mouse no card */
+.ministry-card:hover h3 {
+  background-position: right center;
+  filter: drop-shadow(0 2px 5px rgba(59, 110, 165, 0.28));
+}
+
+/* Ícone redondo com acabamento metálico */
 .ministry-toggle-icon {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  border: 1px solid rgba(212, 175, 55, 0.45);
-  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: linear-gradient(
+    135deg,
+    rgba(197, 155, 39, 0.1) 0%,
+    rgba(255, 243, 176, 0.22) 50%,
+    rgba(176, 125, 25, 0.1) 100%
+  );
   color: var(--color-primary);
   font-size: 1.05rem;
   font-weight: 700;
@@ -79,14 +140,15 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background 0.2s ease, color 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 .ministry-card:hover .ministry-toggle-icon,
 .ministry-card-open .ministry-toggle-icon {
-  background: var(--color-primary);
-  color: #f3e08b;
-  border-color: #d4af37;
+  background: linear-gradient(135deg, #0e2647 0%, #071426 100%);
+  color: #FFF3B0;
+  border-color: #E5B842;
+  box-shadow: 0 2px 10px rgba(229, 184, 66, 0.3);
 }
 
 .ministry-card-body {
@@ -108,18 +170,19 @@
   display: inline-block;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #f3e08b;
+  color: #FFF3B0;
   text-decoration: none;
-  padding: 7px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
   background: linear-gradient(135deg, #0e2647 0%, #071426 100%);
-  border: 1px solid rgba(212, 175, 55, 0.55);
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  border: 1px solid #E5B842;
+  box-shadow: 0 4px 12px rgba(11, 31, 58, 0.18), 0 0 10px rgba(229, 184, 66, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .ministry-cta:hover {
-  opacity: 0.92;
   transform: translateX(2px);
+  box-shadow: 0 6px 16px rgba(11, 31, 58, 0.24), 0 0 14px rgba(229, 184, 66, 0.35);
 }
 
 @keyframes ministryFadeIn {
