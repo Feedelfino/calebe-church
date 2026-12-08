@@ -21,64 +21,61 @@
 }
 
 .service-card {
-    width:100%;
-    flex: 1 1 280px;
-    max-width: 340px;
-
-    padding: var(--space-lg);
-
-    border-radius: 16px;
-
-    background-color: var(--color-background);
-
-    text-align: left;
-
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  flex: 1 1 280px;
+  max-width: 340px;
+  padding: var(--space-lg);
+  border-radius: 16px;
+  background-color: var(--color-background);
+  border-top: 3px solid #c59b27;
+  text-align: left;
+  box-shadow: 0 8px 24px rgba(11, 31, 58, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-6px);
-
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.16);
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(11, 31, 58, 0.16);
 }
 
 .service-card span {
-    display: block;
-
-    margin-bottom: var(--space-sm);
-
-    background: linear-gradient(135deg, #C59B27 0%, #FFF3B0 26%, #E5B842 50%, #FFF7C2 74%, #B07D19 100%);
+  display: inline-block;
+  margin-bottom: var(--space-sm);
+  background: linear-gradient(
+    135deg,
+    #7a5310 0%,
+    #b8860b 45%,
+    #8c6214 75%,
+    #6b470b 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 2px 6px rgba(229, 184, 66, 0.25));
-
-    font-weight: 700;
+  filter: drop-shadow(0 1px 1px rgba(11, 31, 58, 0.18));
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
 }
 
 .service-card h3 {
-    margin-bottom: var(--space-md);
-
-    color: var(--color-primary);
-
-    font-size: var(--font-size-xl);
+  margin-bottom: var(--space-md);
+  color: var(--color-primary);
+  font-size: var(--font-size-xl);
 }
 
 .service-card p {
-    color: var(--color-text);
-    
-    line-height: 1.7;
+  color: var(--color-text);
+  line-height: 1.7;
 }
 
 @media (max-width: 768px) {
-    .services-grid {
-        flex-direction: column;
-        align-items: center;
-    }
-    .service-card {
-        max-width: 100%;
-    }
+  .services-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    max-width: 100%;
+  }
 }
