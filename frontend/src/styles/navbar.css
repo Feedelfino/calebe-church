@@ -115,12 +115,27 @@
   color: transparent !important;
   -webkit-text-fill-color: transparent !important;
   filter: drop-shadow(0 1px 4px rgba(255, 255, 255, 0.22));
-  transition: transform 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+  transition: transform 0.2s ease, filter 0.2s ease;
 }
 
+/* Efeito Dourado Metálico ao passar o mouse em Contato, WhatsApp e Instagram */
 .navbar-menu a:hover,
-.navbar-contact-trigger:hover {
-  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.55));
+.navbar-contact-trigger:hover,
+.navbar-contact-trigger[aria-expanded="true"],
+.navbar-contact-menu a:hover {
+  background: linear-gradient(
+    135deg,
+    #C59B27 0%,
+    #FFF3B0 26%,
+    #E5B842 50%,
+    #FFF7C2 74%,
+    #B07D19 100%
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(229, 184, 66, 0.45));
   transform: translateY(-1px);
 }
 
@@ -165,11 +180,6 @@
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 700;
-  transition: background 0.2s ease, filter 0.2s ease;
-}
-
-.navbar-contact-menu a:hover {
-  background: rgba(212, 175, 55, 0.16);
 }
 
 @media (max-width: 768px) {
