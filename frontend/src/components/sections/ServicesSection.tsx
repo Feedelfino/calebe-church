@@ -1,28 +1,49 @@
 import { useEffect, useState } from "react";
-import "../../styles/services-section.css";
-
 import { buscarCultos } from "../../services/cultosService";
 import type { Culto } from "../../services/cultosService";
 import { cultosFallback } from "../../data/cultosFallback";
+import "../../styles/services-section.css";
 
+const CACHE_KEY = "calebe_cultos_cache_v1";
+
+function obterCultosIniciais(): Culto[] {
+  try {
+    const salvo = localStorage.getItem(CACHE_KEY);
+    if (salvo) {
+      const parsed = JSON.parse(salvo);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        return parsed;
+      }
+    }
+  } catch {
+    // Ignora falha de leitura no localStorage
+  }
+  return cultosFallback;
+}
 
 function ServicesSection() {
-  const [cultos, setCultos] = useState<Culto[]>([]);
+  const [cultos, setCultos] = useState<Culto[]>(obterCultosIniciais);
 
   useEffect(() => {
-    async function carregarCultos() {
+    let ativo = true;
+
+    async function sincronizarCultos() {
       try {
         const dados = await buscarCultos();
-
-        setCultos(dados);
+        if (ativo && dados.length > 0) {
+          setCultos(dados);
+          localStorage.setItem(CACHE_KEY, JSON.stringify(dados));
+        }
       } catch (error) {
-        console.error("Erro ao carregar cultos:", error);
-
-        setCultos(cultosFallback);
+        console.warn("Usando horários locais enquanto a API inicializa:", error);
       }
     }
 
-    carregarCultos();
+    sincronizarCultos();
+
+    return () => {
+      ativo = false;
+    };
   }, []);
 
   return (
