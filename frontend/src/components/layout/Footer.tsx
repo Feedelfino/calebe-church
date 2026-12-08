@@ -1,5 +1,11 @@
-import "../../styles/footer.css"
-import logoCalebe from "../../assets/logo-calebe.png"
+import "../../styles/footer.css";
+import logoCalebe from "../../assets/logo-calebe.png";
+
+const WHATSAPP_URL =
+  "https://wa.me/5511974137435?text=" +
+  encodeURIComponent(
+    "Olá! Paz do Senhor! Vim pelo site da Calebe Church e gostaria de mais informações."
+  );
 
 function Footer() {
   return (
@@ -22,12 +28,28 @@ function Footer() {
             </p>
 
             <div className="footer-social">
-              <a href="https://youtube.com/@calebechurch" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://youtube.com/@calebechurch"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 YouTube
               </a>
 
-              <a href="https://instagram.com/calebechurch" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://instagram.com/calebechurch"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Instagram
+              </a>
+
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
               </a>
             </div>
           </div>
@@ -35,9 +57,9 @@ function Footer() {
           <div className="footer-column">
             <h3>Navegação</h3>
 
-            <a href="#cultos">Horários</a>
+            <a href="#services">Horários</a>
             <a href="#sobre">Sobre</a>
-            <a href="#ministerios">Ministérios</a>
+            <a href="#ministries">Ministérios</a>
             <a href="#naf">NAF</a>
             <a href="#localizacao">Localização</a>
           </div>
@@ -63,7 +85,7 @@ function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;

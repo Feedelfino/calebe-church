@@ -96,3 +96,74 @@
         font-size: var(--font-size-base);
     }
 }
+/* Menu suspenso do botão Contato (WhatsApp / Instagram) */
+.navbar-contact-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.navbar-contact-trigger {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-contact-trigger:hover {
+  opacity: 0.85;
+}
+
+.navbar-contact-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  min-width: 170px;
+  background: linear-gradient(160deg, #0e2647 0%, #071426 100%);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 10px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  z-index: 1000;
+}
+
+.navbar-contact-menu a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar-contact-menu a:hover {
+  background: rgba(212, 175, 55, 0.16);
+  color: #f3e08b;
+}
+
+@media (max-width: 768px) {
+  .navbar-contact-dropdown {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .navbar-contact-menu {
+    position: static;
+    width: 100%;
+    margin-top: 8px;
+    box-shadow: none;
+  }
+}
