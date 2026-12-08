@@ -184,3 +184,11 @@
     line-height: 1.2;
   }
 }
+
+@media (max-width: 900px) {
+  .about-grid,
+  .about-cards,
+  .about-values {
+    grid-template-columns: 1fr !important;
+  }
+}

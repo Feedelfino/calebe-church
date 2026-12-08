@@ -17,18 +17,19 @@
   display: flex;
   gap: var(--space-lg);
   justify-content: center;
-  flex-direction: wrap;
+  flex-wrap: wrap;
 }
 
 .service-card {
     width:100%;
-    max-width: 320px;
+    flex: 1 1 280px;
+    max-width: 340px;
 
     padding: var(--space-lg);
 
     border-radius: 16px;
 
-    background-color: var(--color-bakground);
+    background-color: var(--color-background);
 
     text-align: left;
 

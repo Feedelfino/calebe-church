@@ -191,3 +191,17 @@
     font-size: 1.45rem;
   }
 }
+
+
+@media (max-width: 600px) {
+  .virada-floating-btn {
+    bottom: 14px;
+    right: 12px;
+    padding: 9px 12px;
+    font-size: 0.74rem;
+    max-width: 52vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

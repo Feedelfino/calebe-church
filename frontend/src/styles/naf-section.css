@@ -43,7 +43,9 @@
 
 .naf-grid {
   display: grid;
-  grid-template-columns: repeat(2, 420px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  max-width: 900px;
+  margin: 0 auto;
   justify-content: center;
   gap: var(--space-lg);
 }

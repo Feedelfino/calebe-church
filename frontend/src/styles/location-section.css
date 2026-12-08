@@ -162,3 +162,15 @@
         text-align: center;
     }
 }
+
+@media (max-width: 900px) {
+  .location-content {
+    grid-template-columns: 1fr;
+  }
+
+  .location-map,
+  .location-card {
+    min-height: 280px;
+    padding: var(--space-lg);
+  }
+}
